@@ -1,0 +1,27 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local secrets and private documents
+.env
+.env.*
+!.env.example
+uploads/
+*.pdf
+!backend/tests/fixtures/sample-student-cv.pdf
+
+# Frontend
+node_modules/
+.next/
+dist/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
